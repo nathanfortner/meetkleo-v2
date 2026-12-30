@@ -6,7 +6,7 @@
 
 	let title = 'Speak German, Italian or Spanish with a real teacher';
 	let metadescription =
-		'Kleo is an iPhone and iPad app of video lessons with native teachers. They talk to you, you answer out loud, and you get feedback right away.';
+		'Kleo is an iPhone and iPad app with real teachers on video, not on a call. Your teacher talks to you, waits for your answer, and Kleo tells you how you did.';
 
 	const appStore = 'https://apps.apple.com/app/id1535893500';
 	const badge = '/images/icons/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg';
@@ -63,8 +63,8 @@
 		<div class="pitch">
 			<h1>Learn to speak {lang} from a real teacher.</h1>
 			<p class="lede">
-				Kleo lessons are videos of native teachers who talk to you. You answer out loud, and you get feedback
-				right away.
+				Your teacher is on video, not on a call. She talks to you, waits for your answer, and Kleo tells you
+				how you did. No scheduling, no one watching, any time you have five minutes.
 			</p>
 
 			<div class="langs" role="group" aria-label="Choose a language">
@@ -216,6 +216,7 @@
 		line-height: 1.02;
 	}
 	.lede {
+		text-wrap: pretty;
 		margin-top: 1.25rem;
 		max-width: 34rem;
 		font-size: 1.25rem;
