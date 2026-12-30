@@ -191,6 +191,26 @@ Custom colors:
 - **Output:** `build/` directory
 - **Prerendering:** Static pages prerendered
 
+### Render MCP Integration
+
+The **Render MCP** (Model Context Protocol) server is installed and configured, providing direct access to Render's API for managing deployments and infrastructure.
+
+**Workspace:** Nathan Fortner's Workspace (`tea-cspvan0gph6c739fda80`)
+
+**Available capabilities:**
+- List and manage services, deployments, and logs
+- Create/update web services, static sites, cron jobs
+- Manage Postgres and Key-Value databases
+- View metrics (CPU, memory, HTTP requests, bandwidth)
+- Query Render-hosted Postgres databases
+- Update environment variables
+
+**Common commands:**
+- `list_services` - View all deployed services
+- `list_deploys` - Check deployment history
+- `list_logs` - View application/request/build logs
+- `get_metrics` - Monitor resource usage
+
 ## Site Flow
 
 ```
