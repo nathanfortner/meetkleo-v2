@@ -367,7 +367,7 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription":"Check out the world's first interactive video pronunciation series",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/ca4af2d1-75a0-4ecb-ba92-54ae7d6bef78_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/vqpBxxXTzDLrK8MJ7",
+
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "pronunciation",
@@ -382,7 +382,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Fan favorite. By popular request, conquer the sounds needed to master this important word",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/8d1452e6-86cc-4b49-a900-f3f9d175d240_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/fRaeUViwK1vqMbwx6",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "pronunciation",
@@ -397,7 +396,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Feli from Germany shows how to spread the love on Valentine's Day or any day of the year",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/2bedcc3a-8b1c-419b-9a92-f943318d1c90_0.1",
-        "lessonLink": "https://meetkleo.page.link/PB7sEVxCccfVdmKh9",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -411,7 +409,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Use the right greeting no matter the time of day",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/f2e5808d-474e-4011-85bd-6137e3ce7676_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/H7js7VTMia2b5DrN7",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "course",
@@ -426,7 +423,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": `Feli from Germany shares her best tips for the German "CH." Pronounce the word ich/I - like a pro`,
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/732a9522-95b5-4d5b-9eb9-b9d6d581ff99_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/TrG7Z5jp9BipTBP58",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "pronunciation"
@@ -440,7 +436,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": `Hiss like a cat and clear your throat. Know when to use each sound`,
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/fb35ae5e-b7e2-4f50-b633-aac99c5fc63c_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/CYu2BdAa2MmEkrKP8",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "pronunciation"
@@ -454,7 +449,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription":"That's a word, not a sentence. Need we say more? It's tongue twister time!",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/other/Web/tongue_twisterF92122v3.jpg",
-        "lessonLink": "https://meetkleo.page.link/4Lkpsb1be4xXwXGr8",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -468,7 +462,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": `"Fingers crossed" and more! Sound like a local with three idioms you can use all the time`,
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/8db75fa2-2cee-484b-99f5-b313992324d3_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/zqJekmxWzMheJuVQ6",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -482,7 +475,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Pronounce the letter V as an F-sound. See how this changes with loan words from other languages",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/f39e237c-d863-4f54-bf86-6c720b882885_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/u6jFKsZZHfQ9uh8TA",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "pronunciation"
@@ -496,7 +488,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": `Learn to say things like "I learned something cool!" See an important usage of the indefinite pronoun etwas`,
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/18ff61d9-e1ba-47e5-950f-da0721bb6783_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/xH6hN2oiucguoeoJA",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "course"
@@ -510,7 +501,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Prost! Make your next German meal a success with these three phrases",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/134c97bc-7772-4a62-9af4-c4c8d3ed7462_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/gBurpfAV6SRU8y9E8",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -524,7 +514,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Get a conversation rolling in any type of situation",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/ba787483-cc2e-4249-91d0-c1250bd2686e_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/2JG7tp4JdnfhQrLQ9",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -538,7 +527,6 @@ export let contents = readable(
         "lessonSetEnd": "",
         "lessonDescription": "Use this simple structure to say what time it is. Understand the basics of military time",
         "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/9feadf09-c758-4695-a11a-af91b3fee513_0.jpg",
-        "lessonLink": "https://meetkleo.page.link/Z3Uw5UNLbsK9EAm48",
         "lessonLock": "free",
         "lessonLanguage": "German",
         "lessonTag": "funtopics"
@@ -552,7 +540,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Share lots of great information about yourself using the top verb in German. Come on in, and meet the family!",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/7b6b8358-9f66-4491-a58d-77c9f8e08b85_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/8oBQQhcQzJbeVRoC9",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -566,7 +553,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Learn high-frequency vocab words to combine with "ich bin." Say that you're happy, nervous, tired, and more`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/1eebbd6a-898d-4eb8-bb6d-cc98da7e65ce_0.png",
-          "lessonLink": "https://meetkleo.page.link/ehfcdpw79U5iWmsn8",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -580,7 +566,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Practice pairing "ich bin" with new vocabulary words to tell others about yourself`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/7011fb8c-5de2-437c-8098-a764e6f519e4_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/4yZktw3w9w24QxgK6",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -594,7 +579,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Share your profession and nationality",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/e45fb92d-48a3-4bcb-a4e0-03d88d48f215_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/QttB8rqTFf2VemzY7",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -608,7 +592,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Exchange names with others in several ways",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/f54041a9-471b-4fc5-a66c-d958790f7b6c_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/XuZB6wboFd7CSeSG7",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -622,7 +605,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Learn must-know words, like yes and no. You'll be able to use these all day long",
           "lessonImage": "",
-          "lessonLink": "https://meetkleo.page.link/7VCLn1HGrX3hx9iq6",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -636,7 +618,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Practice speaking must-know words, like yes and no. You'll really use these all day long",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/e13fe3e8-bc76-4521-ba1c-46f36246a282_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/sN5v5iZ4wreMCK8YA",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -650,7 +631,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Beginner speaking challenge. 12-questions. See all that you can say",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/f7c0576a-8344-4e67-b2fb-cfbc6f25d701_0.png",
-          "lessonLink": "https://meetkleo.page.link/ndDfAF76ibdj8qya8",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -664,7 +644,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Say what you have and even what you're feeling, using the #2 verb in German",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/788ae703-560b-4d1e-bacd-4a3639829aea_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/9ht2BjuXish8UnuZ6",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "course"
@@ -678,7 +657,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Cheer for your home team - in German!",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/47e08c95-c986-4d83-a77e-9d86be1161c4_0.1",
-          "lessonLink": "https://meetkleo.page.link/HzpXHtcnVxARcda9A",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -692,7 +670,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Feli from Germany - also known as dog trainer extraordinaire? Can YOU get Oskar to sit and lay down?",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/e8dfcdc4-ca94-4793-8864-add202b6a098_0.26",
-          "lessonLink": "https://meetkleo.page.link/KggY6xpWaMYPbnPb8",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -706,7 +683,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Try saying some of the hardest words in German. Feli from Germany and her boyfriend Ben tackled this challenge, and now you can too",
           "lessonImage": "",
-          "lessonLink": "https://meetkleo.page.link/4Lkpsb1be4xXwXGr8",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -720,7 +696,6 @@ export let contents = readable(
           "lessonSetEnd": 11,
           "lessonDescription": "Cooking challenge hosted by Feli from Germany. Follow a simple recipe in German. Accompanied by free vocab/drill lessons",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/84b7632c-11cb-4d50-9d86-d0b973d1dc07_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/1ytcgkxJkZF1TeDs7",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -734,7 +709,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Learn about regional variations in how the “S” is pronounced at the start of words",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/a2cc1df4-e47d-4efc-abee-618116f5f0e3_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/AEahDBvcCYpSvZW76",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "pronunciation"
@@ -748,7 +722,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Order a drink or two at a Kneipe. Meet up with Geoff & Alex from "Americans in Germany Drinking Whiskey" podcast`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/7c06a1c8-dd10-450d-afe1-f5b844c79da8_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/rveCuoJ5vZymoJrdA",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -762,7 +735,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription":`Hosted by "Americans in Germany Drinking Whiskey" podcast. Holiday special!`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_de/lesson/tile/40ff2cd0-dd76-4046-ba4c-3401c9867e8a_0.23",
-          "lessonLink": "https://meetkleo.page.link/rioJHbytv63iLdQZ8",
           "lessonLock": "free",
           "lessonLanguage": "German",
           "lessonTag": "funtopics"
@@ -776,7 +748,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `See if you can choose the right formality level to match each situation`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/3953c6a6-4d98-4717-bde6-e575573f31f9_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/2RyaypmshiVPDiHL7",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course",
@@ -791,7 +762,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Learn conjugation in context. Use regular A-R verbs for singular subjects`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/5c50fa8a-e800-4ae1-b154-09cd2b91097b_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/jNp23fecTDgFGUw59",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course",
@@ -806,7 +776,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Build informal commands to help train the family dog`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/191bc634-ace8-4dfa-84aa-2d1e273bee30_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/XJUPYX4wZj4r8Lse8",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course",
@@ -821,7 +790,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Say what you want by pairing "Quiero" with both things and actions. Come on in, and meet the family!`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/1abca158-3f19-499d-b3f5-ffff2a85cb8e_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/ve751qD5nvaN3Q5c7",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -835,7 +803,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Learn high-frequency vocab words to pair with "Quiero." Want to travel or speak Spanish? Say it here`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/1eebbd6a-898d-4eb8-bb6d-cc98da7e65ce_0.png",
-          "lessonLink": "https://meetkleo.page.link/bEwSTYTPBA5vKdhm7",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -849,7 +816,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Practice pairing "Quiero" with new vocabulary words to express what you want`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/96203faa-1669-4591-b0d8-8f963a2b78ce_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/YcGuf99wWq2Ynm9L8",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -863,7 +829,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Understand "Yo quiero" vs. "Quiero". See why it's subject-optional when speaking Spanish`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/4809b72c-f5c1-4eb3-8626-14639f7b1811_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/4ak6GTzvYQHUjM436",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -877,7 +842,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Learn must-know words, like yes and no. You'll be able to use these all day long",
           "lessonImage": "",
-          "lessonLink": "https://meetkleo.page.link/LKgchbnTJnYccNqf9",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -891,7 +855,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Practice speaking must-know words, like yes and no. You'll use these all day long",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/24d5250c-ed73-4194-948b-a9839a1bc8ce_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/L3hPcYAEN1F8HXxc9",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -905,7 +868,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Use "Me gustaría" to make softer requests. Discover when to use this form`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/6739d81d-18d7-41c5-8ab1-d48679e1aaf8_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/32TtVfzmA1ueqVMKA",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -919,7 +881,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Discover an important cultural norm in Latin America`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/e8c99838-030a-4cb9-833a-66dc9fad86f3_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/sgKfZpthLduZKtbN8",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -933,7 +894,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Beginner speaking challenge. 11-questions. See all that you can say",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/1eebbd6a-898d-4eb8-bb6d-cc98da7e65ce_0.png",
-          "lessonLink": "https://meetkleo.page.link/taVa38dZfUL56aaK7",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -947,7 +907,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Share lots of great information about yourself using the top verb in Spanish",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/cdbb9768-438d-493e-a969-b0de369409a7_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/CFjxzMG8P5tAeFuJA",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -961,7 +920,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Know when to use each of Spanish's verbs meaning "to be". Choose "Soy" vs. "Estoy"`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/d76ae957-6f5b-4cdc-b6c9-319de2b82288_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/M1VroMUVxNagxk4e8",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "course"
@@ -975,7 +933,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Speaking challenge pulling from earlier course content. 7-questions. See all that you can say",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/76d94d40-d940-47c6-84a7-f97e2e7b8c4d_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/LXsZU1TxkLhFDnKz5",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "funtopics"
@@ -989,7 +946,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Intermediate speaking challenge. Covering 10 things you might want to share about yourself",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/978590bf-8272-471f-b2c1-bc240b3f321a_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/Yua9xR4Wyst3zDxQ7",
           "lessonLock": "free",
           "lessonLanguage": "Spanish",
           "lessonTag": "funtopics"
@@ -1003,7 +959,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Know how to spread the love on Valentine's Day or any day of the year. You'll surely fall in love with the language of love!",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/a700080a-54dd-4027-8c52-c629206947f5_0.10",
-          "lessonLink": "https://meetkleo.page.link/Wt9gHVA8RmM1j2rs6",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "newrelease": "yes",
@@ -1018,7 +973,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Use the right greeting no matter the time of day",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/1eadd259-b6e0-44e8-9247-606182a07e05_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/xGpuQ11rSsGnDuHf8",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "newrelease": "yes",
@@ -1033,7 +987,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Order your favorite Italian food or drink. Meet up with Andrea from "Simplitalian"`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/20506592-4e4c-4f3e-9402-18d3216532a5_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/3NqFC4CYpoXNP4ay7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics"
@@ -1047,7 +1000,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Say farewell to the same old goodbyes! End your conversations smoothly. Buona giornata!",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/7b3dde4d-230b-421d-b16f-19ccd7d9b5c1_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/JhZUj6JT7PVbB9pG8",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics"
@@ -1061,7 +1013,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "What's up? How's life? Avoid a boring routine with more ways to ask how someone is doing",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/c812f433-f230-4e6c-9c59-36d878e36ca0_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/jNyy1xNvby9tZdsF9",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics"
@@ -1075,7 +1026,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Cin cin! Make your next Italian meal a success with these three phrases",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/e9e31388-4d07-491d-a889-46258225294c_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/xAes7RP7FeQwXxFi8",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics"
@@ -1089,7 +1039,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Share lots of great information about yourself using the top verb in Italian. Come on in, and meet the family!",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/ea0e0322-6498-4cf5-baf9-4f8d87d29b35_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/M5ctFHNNkFscP7bBA",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1103,7 +1052,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Learn high-frequency vocab words to combine with "Sono." Say that you're happy, sad, and more`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_es/lesson/tile/1eebbd6a-898d-4eb8-bb6d-cc98da7e65ce_0.png",
-          "lessonLink": "https://meetkleo.page.link/q4eDePPpgTFda3Gs5",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1117,7 +1065,6 @@ export let contents = readable(
           "lessonSetEnd": 3,
           "lessonDescription": `Practice pairing "Sono" with new vocabulary words to tell others all about yourself`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/b6889bdc-f8f1-458b-bbdf-ca3f78f2ae90_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/5boRhrLmewDta6C39",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1131,7 +1078,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Choose the right verb to express how you're feeling or doing. Ask the same of others`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/df357471-2dc5-4968-b6fe-888975694774_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/yhxYJWg6YuzhEjDf7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1145,7 +1091,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Share your profession and nationality",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/f2eb568e-0182-4c01-9a44-d86269ffbe8b_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/sK9nHoaEceAJSTPC9",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1159,7 +1104,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Learn must-know words, like yes and no. You'll be able to use these all day long",
           "lessonImage": "",
-          "lessonLink": "https://meetkleo.page.link/6YiEBVcyBTRCbnE67",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1173,7 +1117,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Practice speaking must-know words, like yes and no. You'll use these all day long",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/b0c1baef-1827-46a2-b68f-0084e95265a8_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/uX8XoKPJ143AHgcR6",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1187,7 +1130,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Exchange names with others in several ways",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/694550ef-1ae4-47f3-89f3-b146c565556c_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/4zsFjUQB7QLHSZR48",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1201,7 +1143,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Beginner speaking challenge. 12-questions. See all that you can say",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/033015af-f3cb-4dea-8799-50cf253afcc0_0.png",
-          "lessonLink": "https://meetkleo.page.link/LjSM7k6bXYWid91R8",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1215,7 +1156,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Say what you want by pairing "Voglio" with both things and actions`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/1892be7f-8907-4a59-8f88-fdc4391b3063_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/59JsxJpp5BhTHJRQ7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "course"
@@ -1229,7 +1169,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Speaking challenge pulling from earlier course content. 9-questions. See all that you can say",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/120df915-73df-496d-aeac-7b49923987e7_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/HmE4WmUFQXvoThVU7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics"
@@ -1243,7 +1182,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `You won't want to miss this special holiday lesson. Discover Italian traditions and greetings. Buon Natale!`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/4d3a0f23-780e-445f-a9d8-51ca4d08fa38_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/viuNYw8pETiqed3J7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics",
@@ -1257,7 +1195,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Learn what to eat, wear, and say - to bring good luck for the new year. Buon Anno!`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_it/lesson/tile/eb9d1856-2c11-4f7e-80b4-2413e672b228_1.png",
-          "lessonLink": "https://meetkleo.page.link/TbbYWq5KVgCqkThd7",
           "lessonLock": "free",
           "lessonLanguage": "Italian",
           "lessonTag": "funtopics",
@@ -1271,7 +1208,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Find all that you need - people, places and things. Use various forms of "Where is?"`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/6806c3c7-5bff-4812-a615-6a3190b12002_0.21",
-          "lessonLink": "https://meetkleo.page.link/3Y4tSp4Rw4CUMvVX9",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course",
@@ -1286,7 +1222,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "What are your favorite things and activities? Share them here. This is a great way to connect with a new friend",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/b41a6639-91f8-4506-91d7-d0fd5fad713a_0.26",
-          "lessonLink": "https://meetkleo.page.link/M2nGWJink5hKBmVX9",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course",
@@ -1301,7 +1236,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "You know how to start a conversation. Now here's how to keep it rolling",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/cfa97da0-fbee-4f93-a8b7-2bdf0a746892_0.26",
-          "lessonLink": "https://meetkleo.page.link/6CgbrxVvvnHEQJmQ7",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"
@@ -1315,7 +1249,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Discover the special events and traditions celebrated in Ukraine. Practice saying the greetings of the season",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/a41b538c-017e-4e90-9182-5361d53b24c2_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/ok9u8KjeS4iUmJBh6",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "funtopics"
@@ -1329,7 +1262,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Say what you want in Ukrainian. Cover a variety of topics, such as ordering food and saying what you want to do",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/8ab798d7-f386-4d9f-b5e2-7f21f26d1894_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/bsfmGTqQ2wfG4WpbA",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"
@@ -1343,7 +1275,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Need to ask someone for help? Mila’s got you covered. Learn to say what you need in a variety of situations",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/eb8b917b-f984-4f2b-a562-8964552cab7c_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/aoXCG4YigT3Uth6U8",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"
@@ -1357,7 +1288,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Express yourself in Ukrainian with these important greetings. Try using these the next time you run into someone",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/1631101f-703d-44f6-bb14-493c142c45cf_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/K9wURJQDJSzFbuT99",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"
@@ -1371,7 +1301,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": `Use "I am" to share lots of great information about yourself, including your name and where you're from`,
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/6b8e57f4-bd4e-4f8e-9051-fd6bd9a968e8_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/xF1EdNZsogpvLsBB6",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"
@@ -1385,7 +1314,6 @@ export let contents = readable(
           "lessonSetEnd": "",
           "lessonDescription": "Learn about the gender of words in Ukrainian. You'll be able to say how you're feeling and what you do",
           "lessonImage": "https://ddseu0ssi.mo.cloudinary.net/images/en_nt_uk/lesson/tile/e14940ef-e8ba-40e3-8a5f-d1a98e4e2341_0.jpg",
-          "lessonLink": "https://meetkleo.page.link/txnmjj2ykBkNJkdu7",
           "lessonLock": "free",
           "lessonLanguage": "Ukrainian",
           "lessonTag": "course"

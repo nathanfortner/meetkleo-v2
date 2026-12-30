@@ -1,0 +1,11 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "8WFFHQ88C6.com.wesayhi.mobile",
+        "paths": ["/app/*"]
+      }
+    ]
+  }
+}

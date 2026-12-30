@@ -1,6 +1,6 @@
 <script>
     import { andreaOffer } from '$lib/utils/stores.js';
-    let downloadLink = `https://meetkleo.page.link/JhZUj6JT7PVbB9pG8`;
+    let downloadLink = `https://www.meetkleo.com/app/open?id=7b3dde4d-230b-421d-b16f-19ccd7d9b5c1&type=video&locale=it`;
     import Seohead from '$lib/SEO/seohead.svelte';
       
     let title = 'Simplitalian - Say Farewell';

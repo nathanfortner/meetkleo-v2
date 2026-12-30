@@ -2,7 +2,7 @@
     import Reviewcard from "$lib/components/reviewcard.svelte";
 	
 
-    let downloadLink = `https://meetkleo.page.link/vqpBxxXTzDLrK8MJ7`;
+    let downloadLink = `https://www.meetkleo.com/app/open?id=ca4af2d1-75a0-4ecb-ba92-54ae7d6bef78&type=video&locale=de`;
 </script>
 
 <svelte:head>

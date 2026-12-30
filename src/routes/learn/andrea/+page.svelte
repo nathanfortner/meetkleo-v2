@@ -1,6 +1,6 @@
 <script>
   import { andreaOffer } from '$lib/utils/stores.js';
-  let downloadLink = `https://meetkleo.page.link/jNyy1xNvby9tZdsF9`;
+  let downloadLink = `https://www.meetkleo.com/app/open?id=c812f433-f230-4e6c-9c59-36d878e36ca0&type=video&locale=it`;
   import Seohead from '$lib/SEO/seohead.svelte';
     
   let title = 'Andrea - Simplitalian';
