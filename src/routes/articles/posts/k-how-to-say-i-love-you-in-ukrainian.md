@@ -15,7 +15,7 @@ articleimage: Articles/ukrainian_love_v3.jpg
 tldr: "Ukrainian has two ways to say 'I love you': 'Я тебе кохаю' (ya tebe kokhayu) for romantic love, and 'Я тебе люблю' (ya tebe lyublyu) for general love (family, friends, things). Common endearments: 'кохання моє' (my love), 'любий/люба' (dear), 'сонечко' (little sun/sunshine)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

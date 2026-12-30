@@ -15,7 +15,7 @@ articleimage: Articles/esstset_cover2_10_22_22v4_F.jpg
 tldr: "The German ß (called 'ess-tset' or 'sharp S') is pronounced exactly like the double-s in 'miss'. Despite looking unusual, it's one of the easiest German letters - just say 'ss'. Used in words like 'groß' (big) and 'Straße' (street)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

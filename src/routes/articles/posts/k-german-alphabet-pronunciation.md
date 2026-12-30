@@ -15,7 +15,7 @@ articleimage: Articles/alphabet_cover2_11_18_22_F.jpg
 tldr: "The German alphabet has 26 letters like English plus 4 unique letters (ß, Ä, Ö, Ü). German is phonetic, so once you learn each sound, you can pronounce any word. This guide covers every letter with audio examples and tips."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

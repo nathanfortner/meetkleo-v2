@@ -1,7 +1,7 @@
 <script>
-    import {newsitems} from '$lib/utils/stores.js';
+    import {newsitems} from '#lib/utils/stores.js';
 
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
     
     let title = 'News';
     let metadescription = 'find out the latest content and feature release schedules and all things Kleo';

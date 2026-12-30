@@ -24,9 +24,13 @@ Feature branches (like `ai_upgrade`) can be pushed freely.
 
 ## Tech Stack
 
-- **Framework:** SvelteKit 1.20.4 with Vite
-- **UI:** Svelte 4.2.20 + Tailwind CSS 3.1.8
-- **Content:** mdsvex 0.11.0 (Markdown to Svelte)
+- **Framework:** SvelteKit 3 with Vite 8 (config lives in `vite.config.js`; there is no `svelte.config.js`)
+- **UI:** Svelte 5 (components still use Svelte 4 syntax) + Tailwind CSS 3.4
+- **Content:** mdsvex 0.12.8 (Markdown to Svelte). Held on 0.12; mdsvex 1.x is a rewrite and drops article metadata
+- **Preprocess:** svelte-preprocess, needed for `<style src=...>` in the articles
+- **Imports:** `#lib/...` with file extensions (replaces `$lib`)
+- **Node:** 22.17 or newer
+- **Before/after page checks:** `scripts/compare/README.md`
 - **Deployment:** Node.js adapter (Render)
 - **Analytics:** Google Tag Manager, Fathom, Facebook Pixel
 - **CDN:** Cloudinary for images

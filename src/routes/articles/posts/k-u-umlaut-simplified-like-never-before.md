@@ -15,7 +15,7 @@ articleimage: Articles/u_umlaut_coverimage2_10.1.22.jpg
 tldr: "The German Ü (U umlaut) has no English equivalent - it sounds like you've smelled something unpleasant. To make it: round your lips like saying 'oo' but try to say 'ee' instead. Long Ü is in 'über', short Ü is in 'fünf'."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

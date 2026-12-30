@@ -15,7 +15,7 @@ articleimage: Articles/ukrainian_sounds_v3.jpg
 tldr: "Ї (yi) = 'YEE' as in 'yield' - unique to Ukrainian (їжа = food, Київ = Kyiv). Є (ye) = 'YE' as in 'yes' (Європа = Europe). Ґ = hard G as in 'go' - rare but important (ґанок = porch). Also learn Щ (shch) and Ц (ts) - sounds that take practice but are essential for proper Ukrainian."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

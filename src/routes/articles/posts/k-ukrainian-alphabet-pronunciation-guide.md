@@ -15,7 +15,7 @@ articleimage: Articles/ukrainian_alphabet_v3.jpg
 tldr: "Ukrainian uses the Cyrillic alphabet with 33 letters. Many look familiar but sound different (H sounds like English H, P sounds like R). Unique letters: Ї (YEE), Є (YE), Ґ (hard G). Good news: Ukrainian is phonetic - each letter has one consistent sound. Start by learning 'привіт' (hello) and 'так' (yes)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

@@ -15,7 +15,7 @@ articleimage: Articles/me_cover2_11_1_22_F.jpg
 tldr: "Use 'mich' as a direct object and after accusative prepositions (für, ohne, gegen). Use 'mir' as an indirect object and after dative prepositions (mit, bei, zu). Example: 'Siehst du mich?' (Do you see me?) vs 'Hilf mir!' (Help me!)"
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

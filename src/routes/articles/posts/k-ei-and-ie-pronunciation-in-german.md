@@ -15,7 +15,7 @@ articleimage: Articles/ei_blog_coverimage2_10.1.22.jpg
 tldr: "Simple rule: German EI sounds like English 'I' (as in 'eye'), and German IE sounds like English 'E' (as in 'see'). Just remember: the SECOND letter tells you the sound. EI = 'mein' (mine), IE = 'Lied' (song)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

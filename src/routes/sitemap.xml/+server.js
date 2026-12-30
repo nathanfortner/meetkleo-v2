@@ -1,4 +1,4 @@
-import { fetchMarkdownPosts } from '$lib/utils';
+import { fetchMarkdownPosts } from '#lib/utils/index.js';
 
 export const prerender = true;
 

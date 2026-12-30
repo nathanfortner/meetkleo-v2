@@ -15,7 +15,7 @@ articleimage: Articles/twoch_cover2v2_10_1_22.jpg
 tldr: "German CH has two pronunciations: a soft 'hissing cat' sound (after most vowels) and a guttural 'throat-clearing' sound (after A, O, U, AU). The soft sound is more common and appears in essential words like 'ich' (I) and 'nicht' (not)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

@@ -15,7 +15,7 @@ articleimage: Articles/ich_cover2_10_1_22.jpg
 tldr: "To pronounce 'ich' (I) in German: use a short 'i' sound like in 'in', then add the soft CH sound like a hissing cat. The CH has no English equivalent - try whispering 'huge' and exaggerating the 'h' sound."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

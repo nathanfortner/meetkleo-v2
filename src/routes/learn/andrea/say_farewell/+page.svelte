@@ -1,7 +1,7 @@
 <script>
-    import { andreaOffer } from '$lib/utils/stores.js';
+    import { andreaOffer } from '#lib/utils/stores.js';
     let downloadLink = `https://meetkleo.page.link/JhZUj6JT7PVbB9pG8`;
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
       
     let title = 'Simplitalian - Say Farewell';
     let metadescription = 'Practice speaking Italian with Andrea from Simplitalian. Practice different ways to end a conversation like a local!';

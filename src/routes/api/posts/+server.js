@@ -1,5 +1,4 @@
-import { fetchMarkdownPosts } from '$lib/utils';
-import { json } from '@sveltejs/kit';
+import { fetchMarkdownPosts } from '#lib/utils/index.js';
 
 export const GET = async () => {
   try {
@@ -9,7 +8,7 @@ export const GET = async () => {
       return new Date(b.meta.date) - new Date(a.meta.date)
     });
 
-    return json(sortedPosts);
+    return Response.json(sortedPosts);
   }
   catch (e) {
     console.log('could not fetch the all posts', e);

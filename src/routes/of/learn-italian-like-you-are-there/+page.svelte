@@ -1,5 +1,5 @@
 <script>
-    import Reviewcard from "$lib/components/reviewcard.svelte";
+    import Reviewcard from "#lib/components/reviewcard.svelte";
 
     let downloadLink = `https://apps.apple.com/us/app/kleo-language-learning/id1535893500?ppid=cfd30d31-cb4e-49b9-82ec-cdc93db14e5f`;
 </script>

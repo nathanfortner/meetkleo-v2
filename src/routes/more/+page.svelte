@@ -1,5 +1,5 @@
 <script>
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
     
     let title = 'More';
     let metadescription = 'keep track of the latest news or learn more about Kleo on the FAQ page';

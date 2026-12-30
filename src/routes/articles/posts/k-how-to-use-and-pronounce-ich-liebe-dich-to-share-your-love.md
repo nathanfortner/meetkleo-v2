@@ -15,7 +15,7 @@ articleimage: Articles/ichliebe_cover2_10_1_22.jpg
 tldr: "'Ich liebe dich' means 'I love you' in German. The key sounds are: 'ich' (with soft CH like a hissing cat), 'liebe' (LEE-buh), and 'dich' (with the same soft CH). Use it with anyone you love - family, friends, or romantic partners."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>
@@ -204,9 +204,8 @@ tldr: "'Ich liebe dich' means 'I love you' in German. The key sounds are: 'ich' 
 <img src={`${WEB_IMG_BASE_URL}Articles/ichliebe_clothhearts_10_1_22.jpg`} width="550px" height="300px" alt="Small hand-made heart cushions on a wooden table.">
 <br>
 <p>While ich liebe dich is the most common way to say I love you, there are additional phrases we can use to express love (and like) in German.</p>
-<p>
-	<Kaudio pid={`927d85a7-479b-4862-ae52-d8ae656d3953_0.mp3`} displayname={`Ich hab dich lieb`} />
-</p>
+<Kaudio pid={`927d85a7-479b-4862-ae52-d8ae656d3953_0.mp3`} displayname={`Ich hab dich lieb`} />
+<p></p>
 <ul>
 		<li>Diminutive of “I love you”</li>
 		<li>Most often used between parents and children or with close friends</li>
@@ -214,25 +213,22 @@ tldr: "'Ich liebe dich' means 'I love you' in German. The key sounds are: 'ich' 
 		<li>Can be shorted to just “Hab dich lieb”</li>
 </ul>
 <br>
-<p>
-	<Kaudio pid={`34b56a37-b85d-4881-9811-c9d05e804b7e_0.mp3`} displayname={`Ich hab dich ganz doll lieb`} />
-</p>
+<Kaudio pid={`34b56a37-b85d-4881-9811-c9d05e804b7e_0.mp3`} displayname={`Ich hab dich ganz doll lieb`} />
+<p></p>
 <ul>
 		<li>Same as the phrase above, but with “very much” added</li>
 		<li>Can be shorted to just “Hab dich ganz doll lieb”</li>
 </ul>
 <br>
-<p>
-	<Kaudio pid={`fa4e0378-837b-4e7f-8565-4829904a5e41_0.mp3`} displayname={`Liebe!`} />
-</p>
+<Kaudio pid={`fa4e0378-837b-4e7f-8565-4829904a5e41_0.mp3`} displayname={`Liebe!`} />
+<p></p>
 <ul>
 		<li>Most slang version; just “Love!”</li>
 		<li>Good to use with anyone you love</li>
 </ul>
 <br>
-<p>
-	<Kaudio pid={`0697af98-cc74-4f04-8b0e-caa36a72fc97_0.mp3`} displayname={`Ich mag dich`} />
-</p>
+<Kaudio pid={`0697af98-cc74-4f04-8b0e-caa36a72fc97_0.mp3`} displayname={`Ich mag dich`} />
+<p></p>
 <ul>
 		<li>Used for “I like you”</li>
 		<li>Can be romantic or platonic, depending on the context</li>

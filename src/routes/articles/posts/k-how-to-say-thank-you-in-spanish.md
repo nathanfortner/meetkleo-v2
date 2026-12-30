@@ -15,7 +15,7 @@ articleimage: Articles/spanish_gracias_v3.jpg
 tldr: "Basic: 'gracias' (thank you). Emphatic: 'muchas gracias' (thank you very much), 'mil gracias' (a thousand thanks). Responses: 'de nada' (you're welcome), 'no hay de qué' (don't mention it). For formal situations, use 'te lo agradezco' (I appreciate it)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

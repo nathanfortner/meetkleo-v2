@@ -15,7 +15,7 @@ articleimage: Articles/danke_cover2v2_10_1_22.jpg
 tldr: "'Danke' means 'thank you' in German and works in any situation. For more emphasis, use 'Danke schön' (thank you very much) or 'Vielen Dank' (many thanks). The 'D' sounds like English, and 'anke' rhymes with 'Yvanka'."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

@@ -15,7 +15,7 @@ articleimage: Articles/a_umlaut_cover2v2_10_1_22.jpg
 tldr: "The German Ä (A umlaut) is the easiest umlaut - it sounds like the 'E' in 'set'. Short Ä is quick like in 'Äpfel' (apples). Long Ä is stretched like in 'Käse' (cheese). It's the only umlaut with an English equivalent sound."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

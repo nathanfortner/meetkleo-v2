@@ -1,5 +1,5 @@
 <script>
-  import Checkmark from '$lib/components/checkmark.svelte';
+  import Checkmark from '#lib/components/checkmark.svelte';
   
   let features =  [
         {

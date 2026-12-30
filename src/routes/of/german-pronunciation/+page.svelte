@@ -1,5 +1,5 @@
 <script>
-    import Reviewcard from "$lib/components/reviewcard.svelte";
+    import Reviewcard from "#lib/components/reviewcard.svelte";
 	
 
     let downloadLink = `https://meetkleo.page.link/vqpBxxXTzDLrK8MJ7`;

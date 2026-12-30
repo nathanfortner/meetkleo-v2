@@ -1,7 +1,7 @@
 <script>
-  import { andreaOffer } from '$lib/utils/stores.js';
+  import { andreaOffer } from '#lib/utils/stores.js';
   let downloadLink = `https://meetkleo.page.link/jNyy1xNvby9tZdsF9`;
-  import Seohead from '$lib/SEO/seohead.svelte';
+  import Seohead from '#lib/SEO/seohead.svelte';
     
   let title = 'Andrea - Simplitalian';
   let metadescription = 'learn Italian with Andrea from Simplitalian. Interactive video lessons with your favorite Italian instagramer';

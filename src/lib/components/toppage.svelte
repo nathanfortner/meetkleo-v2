@@ -1,5 +1,5 @@
 <script>
-  import {valueLang} from '$lib/utils/stores.js';
+  import {valueLang} from '#lib/utils/stores.js';
 
   let deColorFrom = 'from-cyan-600';
   let deColorTo = 'to-[#FDF8B4]';
@@ -25,7 +25,7 @@
   <div class="mb-14">
     <p class="mt-3 md:mt-9 mb-2">
       <span class="block text-5xl md:text-6xl font-bold text-center text-white px-4">What if an app and a tutor had a baby?</span> 
-      <span class={`block text-6xl font-bold text-center text-white  pt-12 text-transparent md:text-8xl bg-clip-text bg-gradient-to-r ${colorFrom} ${colorTo}`}>
+      <span class={`block text-6xl font-bold text-center pt-12 text-transparent md:text-8xl bg-clip-text bg-gradient-to-r ${colorFrom} ${colorTo}`}>
         Meet Kleo
       </span>
     

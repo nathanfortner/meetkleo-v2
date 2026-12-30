@@ -1,20 +1,22 @@
 
 <script>
-    import { page } from '$app/stores';
+    import { page } from '$app/state';
+    import { toStore } from 'svelte/store';
     import { goto } from '$app/navigation';
-    import Blogposts from '$lib/components/blogposts.svelte';
+    import Blogposts from '#lib/components/blogposts.svelte';
     export let data;
 
     // Get language filter from URL query param if present
-    $: klg = $page.url.searchParams.get('lang');
+    const url = toStore(() => page.url);
+    $: klg = $url.searchParams.get('lang');
     $: currentLang = klg || 'All';
 
     // Update URL when filter changes
     function setFilter(lang) {
         if (lang === 'All') {
-            goto('/articles', { replaceState: true, keepFocus: true });
+            goto('/articles', { replace: true, reset: false });
         } else {
-            goto(`/articles?lang=${lang}`, { replaceState: true, keepFocus: true });
+            goto(`/articles?lang=${lang}`, { replace: true, reset: false });
         }
     }
 

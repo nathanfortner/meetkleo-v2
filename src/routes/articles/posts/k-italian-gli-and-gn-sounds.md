@@ -15,7 +15,7 @@ articleimage: Articles/italian_gli_v3.jpg
 tldr: "GLI sounds like 'LLI' in 'million' or 'brilliant' - your tongue presses flat against the roof of your mouth (famiglia, figlio). GN sounds like 'NY' in 'canyon' or 'NI' in 'onion' (gnocchi, lasagna, bagno). Both are single sounds, not two separate letters."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

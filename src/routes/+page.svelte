@@ -1,7 +1,7 @@
 <script>
-	import { valueLang, contents, listOfTestimonialsData } from '$lib/utils/stores.js';
-	import Seohead from '$lib/SEO/seohead.svelte';
-	import Phraseplayer from '$lib/components/home/phraseplayer.svelte';
+	import { valueLang, contents, listOfTestimonialsData } from '#lib/utils/stores.js';
+	import Seohead from '#lib/SEO/seohead.svelte';
+	import Phraseplayer from '#lib/components/home/phraseplayer.svelte';
 	import '@fontsource-variable/manrope/wght.css';
 
 	let title = 'Speak German, Italian or Spanish with a real teacher';
