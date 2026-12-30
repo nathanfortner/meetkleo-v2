@@ -302,30 +302,36 @@
 
 	.steps ol {
 		display: grid;
-		gap: 2rem;
-		margin-top: 2rem;
+		gap: 2.25rem;
+		margin-top: 2.25rem;
 		counter-reset: step;
 	}
 	.steps li {
 		counter-increment: step;
-		padding-top: 1rem;
-		border-top: 3px solid var(--ink);
+		position: relative;
+		padding-left: 3.75rem;
 	}
 	.steps li::before {
 		content: counter(step);
-		display: block;
-		font-size: 1rem;
+		position: absolute;
+		left: 0;
+		top: 0;
+		font-size: 4rem;
 		font-weight: 800;
+		line-height: 0.85;
+		letter-spacing: -0.02em;
 		color: var(--violet);
 	}
 	.steps h3 {
-		margin: 0.25rem 0 0.5rem;
+		margin: 0 0 0.5rem;
 		font-size: 1.375rem;
 		font-weight: 800;
+		line-height: 1.25;
+		text-wrap: balance;
 	}
 	.steps p {
 		max-width: 26rem;
-		font-size: 1.0625rem;
+		font-size: 1.125rem;
 	}
 
 	.lessons ul {
