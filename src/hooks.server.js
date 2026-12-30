@@ -36,5 +36,11 @@ export async function handle({ event, resolve }) {
         ].join('; ')
     );
 
+    // Staging only: keep search engines from indexing the copy of the site.
+    // Set NOINDEX=true on the staging service. Never set it on production.
+    if (process.env.NOINDEX === 'true') {
+        response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    }
+
     return response;
 }
