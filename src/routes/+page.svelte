@@ -6,7 +6,7 @@
 
 	let title = 'Speak German, Italian or Spanish with a real teacher';
 	let metadescription =
-		'Kleo is an iPhone and iPad app of video lessons with native teachers. They talk to you, you answer out loud, and you get feedback right away.';
+		'Kleo is an iPhone and iPad app with real teachers on video, not on a call. Your teacher talks to you, waits for your answer, and Kleo tells you how you did.';
 
 	const appStore = 'https://apps.apple.com/app/id1535893500';
 	const badge = '/images/icons/Download_on_the_App_Store_Badge_US-UK_RGB_blk_092917.svg';
@@ -63,8 +63,8 @@
 		<div class="pitch">
 			<h1>Learn to speak {lang} from a real teacher.</h1>
 			<p class="lede">
-				Kleo lessons are videos of native teachers who talk to you. You answer out loud, and you get feedback
-				right away.
+				Your teacher is on video, not on a call. She talks to you, waits for your answer, and Kleo tells you
+				how you did. No scheduling, no one watching, any time you have five minutes.
 			</p>
 
 			<div class="langs" role="group" aria-label="Choose a language">
@@ -152,14 +152,21 @@
 
 		<section class="guides" aria-labelledby="guides-h">
 			<div class="head">
-				<h2 id="guides-h">Free {lang} pronunciation guides</h2>
+				<h2 id="guides-h">Free pronunciation guides</h2>
 				<a href="/articles">All articles</a>
 			</div>
-			<ul>
-				{#each guides[lang] as g}
-					<li><a href={`/articles/${g.slug}`}>{g.label}</a></li>
+			<div class="groups">
+				{#each [lang, ...languages.filter((l) => l !== lang)] as l (l)}
+					<div>
+						<h3>{l}</h3>
+						<ul>
+							{#each guides[l] as g}
+								<li><a href={`/articles/${g.slug}`}>{g.label}</a></li>
+							{/each}
+						</ul>
+					</div>
 				{/each}
-			</ul>
+			</div>
 		</section>
 
 		<section class="close" aria-labelledby="close-h">
@@ -209,6 +216,7 @@
 		line-height: 1.02;
 	}
 	.lede {
+		text-wrap: pretty;
 		margin-top: 1.25rem;
 		max-width: 34rem;
 		font-size: 1.25rem;
@@ -295,30 +303,36 @@
 
 	.steps ol {
 		display: grid;
-		gap: 2rem;
-		margin-top: 2rem;
+		gap: 2.25rem;
+		margin-top: 2.25rem;
 		counter-reset: step;
 	}
 	.steps li {
 		counter-increment: step;
-		padding-top: 1rem;
-		border-top: 3px solid var(--ink);
+		position: relative;
+		padding-left: 3.75rem;
 	}
 	.steps li::before {
 		content: counter(step);
-		display: block;
-		font-size: 1rem;
+		position: absolute;
+		left: 0;
+		top: 0;
+		font-size: 4rem;
 		font-weight: 800;
+		line-height: 0.85;
+		letter-spacing: -0.02em;
 		color: var(--violet);
 	}
 	.steps h3 {
-		margin: 0.25rem 0 0.5rem;
+		margin: 0 0 0.5rem;
 		font-size: 1.375rem;
 		font-weight: 800;
+		line-height: 1.25;
+		text-wrap: balance;
 	}
 	.steps p {
 		max-width: 26rem;
-		font-size: 1.0625rem;
+		font-size: 1.125rem;
 	}
 
 	.lessons ul {
@@ -388,10 +402,18 @@
 		color: var(--ink);
 	}
 
-	.guides ul {
-		margin-top: 1.25rem;
+	.guides .groups {
+		margin-top: 1.5rem;
 		display: grid;
-		gap: 0;
+		gap: 2rem;
+	}
+	.guides h3 {
+		font-size: 1rem;
+		font-weight: 600;
+		color: var(--soft);
+	}
+	.guides ul {
+		margin-top: 0.25rem;
 	}
 	.guides li a {
 		display: block;
@@ -423,8 +445,8 @@
 		.quotes .grid {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 		}
-		.guides ul {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
+		.guides .groups {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
 			column-gap: 3rem;
 		}
 	}
