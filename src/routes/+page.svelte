@@ -152,14 +152,21 @@
 
 		<section class="guides" aria-labelledby="guides-h">
 			<div class="head">
-				<h2 id="guides-h">Free {lang} pronunciation guides</h2>
+				<h2 id="guides-h">Free pronunciation guides</h2>
 				<a href="/articles">All articles</a>
 			</div>
-			<ul>
-				{#each guides[lang] as g}
-					<li><a href={`/articles/${g.slug}`}>{g.label}</a></li>
+			<div class="groups">
+				{#each [lang, ...languages.filter((l) => l !== lang)] as l (l)}
+					<div>
+						<h3>{l}</h3>
+						<ul>
+							{#each guides[l] as g}
+								<li><a href={`/articles/${g.slug}`}>{g.label}</a></li>
+							{/each}
+						</ul>
+					</div>
 				{/each}
-			</ul>
+			</div>
 		</section>
 
 		<section class="close" aria-labelledby="close-h">
@@ -388,10 +395,18 @@
 		color: var(--ink);
 	}
 
-	.guides ul {
-		margin-top: 1.25rem;
+	.guides .groups {
+		margin-top: 1.5rem;
 		display: grid;
-		gap: 0;
+		gap: 2rem;
+	}
+	.guides h3 {
+		font-size: 1rem;
+		font-weight: 600;
+		color: var(--soft);
+	}
+	.guides ul {
+		margin-top: 0.25rem;
 	}
 	.guides li a {
 		display: block;
@@ -423,8 +438,8 @@
 		.quotes .grid {
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 		}
-		.guides ul {
-			grid-template-columns: repeat(2, minmax(0, 1fr));
+		.guides .groups {
+			grid-template-columns: repeat(3, minmax(0, 1fr));
 			column-gap: 3rem;
 		}
 	}
