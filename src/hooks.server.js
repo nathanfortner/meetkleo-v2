@@ -1,6 +1,13 @@
 /** @type {import('@sveltejs/kit').Handle} */
 export async function handle({ event, resolve }) {
-    const response = await resolve(event);
+    // Staging only (NOINDEX=true, never set on production): add a noindex tag to the HTML.
+    // Needed because pre-built pages such as the articles are served as files and never get
+    // the X-Robots-Tag header below. The setting must be present when the site is built.
+    const noindex = process.env.NOINDEX === 'true';
+    const response = await resolve(event, noindex ? {
+        transformPageChunk: ({ html }) =>
+            html.replace('<head>', '<head>\n\t<meta name="robots" content="noindex, nofollow">')
+    } : undefined);
 
     // Security headers
     response.headers.set('X-Content-Type-Options', 'nosniff');
@@ -38,7 +45,7 @@ export async function handle({ event, resolve }) {
 
     // Staging only: keep search engines from indexing the copy of the site.
     // Set NOINDEX=true on the staging service. Never set it on production.
-    if (process.env.NOINDEX === 'true') {
+    if (noindex) {
         response.headers.set('X-Robots-Tag', 'noindex, nofollow');
     }
 
