@@ -15,7 +15,7 @@ articleimage: Articles/spanish_alphabet_v3.jpg
 tldr: "The Spanish alphabet has 27 letters - the 26 English letters plus Ñ. Key differences: J sounds like English H, LL sounds like Y, H is always silent, and RR is rolled. Most letters have consistent pronunciations, making Spanish one of the most phonetically regular languages."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

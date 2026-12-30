@@ -1,6 +1,6 @@
 <script>
-    import Carousel from '$lib/components/carousel.svelte';
-    import {listOfTestimonialsData} from '$lib/utils/stores.js';
+    import Carousel from '#lib/components/carousel.svelte';
+    import {listOfTestimonialsData} from '#lib/utils/stores.js';
 
     let testimonialsData = $listOfTestimonialsData;
 

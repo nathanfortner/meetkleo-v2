@@ -15,7 +15,7 @@ articleimage: Articles/spanish_ene_v3.jpg
 tldr: "The Spanish Ñ sounds like 'NY' in 'canyon' or 'onion'. It's a single sound, not N+Y. Common words: niño (boy), España (Spain), mañana (tomorrow), año (year). The tilde (~) over the N completely changes the sound and meaning - 'ano' means something very different from 'año'!"
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

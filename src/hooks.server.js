@@ -1,4 +1,4 @@
-/** @type {import('@sveltejs/kit').Handle} */
+/** @type {import('@sveltejs/kit/hooks').Handle} */
 export async function handle({ event, resolve }) {
     // Staging only (NOINDEX=true, never set on production): add a noindex tag to the HTML.
     // Needed because pre-built pages such as the articles are served as files and never get

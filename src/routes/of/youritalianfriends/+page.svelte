@@ -1,7 +1,7 @@
 <script>
-    import { andreaOffer } from '$lib/utils/stores.js';
+    import { andreaOffer } from '#lib/utils/stores.js';
     let downloadLink = `https://apps.apple.com/us/app/kleo-language-learning/id1535893500?ppid=cfd30d31-cb4e-49b9-82ec-cdc93db14e5f`;
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
       
     let title = 'Your Italian Friends';
     let metadescription = 'Everything You Need to Get Speaking Italian Now';

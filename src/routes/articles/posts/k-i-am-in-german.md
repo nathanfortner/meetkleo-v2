@@ -15,7 +15,7 @@ articleimage: Articles/ichbin_cover2_11722_F.jpg
 tldr: "'Ich bin' means 'I am' in German. It's one of the most useful phrases for beginners - use it to share your name (Ich bin Anna), profession (Ich bin Arzt), feelings (Ich bin müde), and location (Ich bin hier). Pronounced 'ikh bin'."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

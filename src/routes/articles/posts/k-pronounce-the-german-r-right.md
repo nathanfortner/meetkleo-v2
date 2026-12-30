@@ -15,7 +15,7 @@ articleimage: Articles/r_blog_cover2_10_31_22_F.jpg
 tldr: "The German R has two pronunciations: a gargling sound (used at the start of words or before vowels) and a barely-there sound (used at the end of words or before consonants). Neither exists in English, but with practice you can master both."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

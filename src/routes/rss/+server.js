@@ -1,10 +1,10 @@
-import { fetchMarkdownPosts } from '$lib/utils'
+import { fetchMarkdownPosts } from '#lib/utils/index.js'
 
 const siteURL = 'https://www.meetkleo.com'
 const siteTitle = 'Kleo'
 const siteDescription = 'Language Learning App'
 
-export const prerender = true
+export const prerender = false
   
 export const GET = async () => {
   const allPosts = await fetchMarkdownPosts()
@@ -14,7 +14,7 @@ export const GET = async () => {
   const options = {
     headers: {
       'Cache-Control': 'max-age=0, s-maxage=3600',
-      'Content-Type': 'application/xml',
+      'Content-Type': 'application/rss+xml',
     }
   };
 

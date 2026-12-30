@@ -1,7 +1,7 @@
 <script>
-    import {faqs} from '$lib/utils/stores.js';
-    import Seohead from '$lib/SEO/seohead.svelte';
-    import SchemaFAQ from '$lib/SEO/SchemaFAQ.svelte';
+    import {faqs} from '#lib/utils/stores.js';
+    import Seohead from '#lib/SEO/seohead.svelte';
+    import SchemaFAQ from '#lib/SEO/SchemaFAQ.svelte';
 
     let title = 'FAQ';
     let metadescription = 'frequently asked questions regarding language learning with Kleo';

@@ -15,7 +15,7 @@ articleimage: Articles/igend_cover2_10_1_22.jpg
 tldr: "In standard German, when words end in '-ig', pronounce it like the soft CH in 'ich' (like a hissing cat). So 'fertig' (finished) sounds like 'fertich', and 'lustig' (funny) sounds like 'lustich'. This is Northern German pronunciation."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

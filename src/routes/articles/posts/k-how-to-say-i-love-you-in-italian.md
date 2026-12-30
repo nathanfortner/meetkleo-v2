@@ -15,7 +15,7 @@ articleimage: Articles/italian_love_v3.jpg
 tldr: "Italian distinguishes between romantic love and affectionate love: 'ti amo' (I love you - romantic, passionate) vs 'ti voglio bene' (I love you - for family, friends, pets). Using 'ti amo' with family would sound strange! Common endearments: 'amore mio' (my love), 'tesoro' (treasure/darling)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

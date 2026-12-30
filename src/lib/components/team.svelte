@@ -1,5 +1,5 @@
 <script>
-  import {members} from '$lib/utils/stores.js';
+  import {members} from '#lib/utils/stores.js';
   import Membercard from './membercard.svelte';
 </script>
 

@@ -1,5 +1,5 @@
 <script>
-    import Reviewcard from '$lib/components/reviewcard.svelte';
+    import Reviewcard from '#lib/components/reviewcard.svelte';
     export let testimonialsData;
     export const getItemId = (index, carouselName = 'review') => `${carouselName}-item-${index}`
 </script>

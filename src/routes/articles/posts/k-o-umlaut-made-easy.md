@@ -15,7 +15,7 @@ articleimage: Articles/o_umlaut_coverimage2_10.1.22.jpg
 tldr: "The German Ö (O umlaut) has no English equivalent - it sounds like you're disgusted by something. It has both a long and short pronunciation. Round your lips as if saying 'O' but try to say 'E' instead."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

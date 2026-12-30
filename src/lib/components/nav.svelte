@@ -1,6 +1,6 @@
 
 <script>
-  import {valueLang} from '$lib/utils/stores.js'
+  import {valueLang} from '#lib/utils/stores.js'
     
   let show = true;
   function showIt() {

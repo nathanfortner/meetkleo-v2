@@ -15,7 +15,7 @@ articleimage: Articles/italian_alphabet_v3.jpg
 tldr: "The Italian alphabet has 21 letters (no J, K, W, X, Y). Key sounds: C before E/I = 'CH' (cena), C before A/O/U = 'K' (casa), G before E/I = 'J' (gelato), G before A/O/U = hard G (gatto). Double consonants are held longer. Italian is highly phonetic - what you see is what you say."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

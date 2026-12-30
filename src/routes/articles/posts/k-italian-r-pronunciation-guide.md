@@ -15,7 +15,7 @@ articleimage: Articles/italian_r_v3.jpg
 tldr: "The Italian R is a tongue-tip trill made at the front of the mouth - never the throat R of English. Single R gets 1-2 taps, double RR gets a longer trill. Practice tip: say 'butter' quickly in American English - that middle sound is close to the Italian single R tap."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

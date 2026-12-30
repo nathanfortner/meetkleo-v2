@@ -1,6 +1,5 @@
 <script>
-    import Reviewcard from "$lib/components/reviewcard.svelte";
-	import { empty } from "svelte/internal";
+    import Reviewcard from "#lib/components/reviewcard.svelte";
 
     let downloadLink = `https://apps.apple.com/us/app/kleo-language-learning/id1535893500?ppid=cfd30d31-cb4e-49b9-82ec-cdc93db14e5f`;
 </script>
@@ -24,7 +23,7 @@
             </p>
             
                 <button class="mt-4 font-semibold">
-                    <a href={downloadLink} onclick="fathom.trackGoal('SBUWXUVP', 10);">
+                    <a href={downloadLink} onclick={() => fathom.trackGoal('SBUWXUVP', 10)}>
                         <span>Start My Immersion</span>
                         <span>Download Now - iPhone</span>
                     </a>
@@ -172,7 +171,7 @@
             </div>
             <div class="flex flex-col px-4 max-w-[700px] mx-auto">
                 <button class="mt-2 text-slate-100 px-2 py-1">
-                    <a href={downloadLink} onclick="fathom.trackGoal('SBUWXUVP', 20);">
+                    <a href={downloadLink} onclick={() => fathom.trackGoal('SBUWXUVP', 20)}>
                         <span>I Want To Learn Like I'm There</span>
                         <span>Download Now - iPhone</span>
                     </a>
@@ -298,18 +297,18 @@
                 />
             </div>
             <div class="min-w-[250px] md:max-w-[500px] mx-auto">
-                <p class="text-[26px]">
+                <div class="text-[26px]">
                     <strong class="text-center">
                         <span>Get <h6 class="inline text-transparent md:text-8xl bg-clip-text bg-gradient-to-r from-pink-600 to-pink-300">Your</h6> Italian Immersion</span>
                         <span>Try For Free</span>
                         <span>(4 Free Lessons)</span>
                     </strong>
-                </p>
+                </div>
             </div>
         </div>
     <div class="flex flex-col max-w-[700px] mx-auto justify-center mt-4">
         <button class="text-slate-100 px-2 py-1">
-            <a href={downloadLink} onclick="fathom.trackGoal('SBUWXUVP', 30);">  
+            <a href={downloadLink} onclick={() => fathom.trackGoal('SBUWXUVP', 30)}>  
             <span>Start My Immersion</span>
             <span>Download Now - iPhone</span>
             </a>
@@ -356,19 +355,19 @@
             </div>
         </div>              
         <div class="md:max-w-[500px] mx-auto mt-8 text-black">
-            <p class="text-[26px] font-semibold tex-center">
+            <div class="text-[26px] font-semibold tex-center">
                     <span>A Slice Of Italy In The</span>
                     <span>Palm Of
                         <h6 class="inline text-transparent md:text-6xl bg-clip-text bg-gradient-to-r from-pink-600 to-pink-300">Your</h6>
                         Hand</span>
-            </p>
+            </div>
         </div>
     </div>
 </div>
 
     <div class="flex flex-col px-4 max-w-[700px] mx-auto">
         <button class="mt-6 text-slate-100 px-2 py-1">
-            <a href={downloadLink} onclick="fathom.trackGoal('SBUWXUVP', 40);">
+            <a href={downloadLink} onclick={() => fathom.trackGoal('SBUWXUVP', 40)}>
             <span>Never Look Back</span>
             <span>Download Now - iPhone</span>
             </a>

@@ -22,7 +22,7 @@
             <p class="py-2">Grab 6 Months for $6 (90% OFF!) with my holiday code: ITALY6</p>
         </div>
         <button class="my-2 font-semibold bg-[#FFF563] py-3 px-8 rounded-xl mx-auto shadow-lg">
-            <a href={downloadLink} onclick="fathom.trackGoal('SBLQ8WYI', 10);">
+            <a href={downloadLink} onclick={() => fathom.trackGoal('SBLQ8WYI', 10)}>
                 <span>LET'S SPEAK ITALIAN!</span>
             </a>
         </button>
@@ -58,7 +58,7 @@
 
     <div class="flex flex-col mx-auto">
         <button class="my-8 font-semibold bg-[#FFF563] py-3 px-8 rounded-xl mx-auto shadow-lg">
-            <a href={downloadLink} onclick="fathom.trackGoal('SBLQ8WYI', 1);">
+            <a href={downloadLink} onclick={() => fathom.trackGoal('SBLQ8WYI', 1)}>
                 <span>GET KLEO NOW!</span>
             </a>
         </button>

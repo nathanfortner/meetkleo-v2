@@ -1,6 +1,6 @@
 <script>
-    import { VERTICAL_LINE_ENTITY } from '$lib/constants/entities';
-    import website from '$lib/config/website';
+    import { VERTICAL_LINE_ENTITY } from '#lib/constants/entities.js';
+    import website from '#lib/config/website.js';
    
     const { siteLanguage, siteTitle } = website;
    

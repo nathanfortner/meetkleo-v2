@@ -15,7 +15,7 @@ articleimage: Articles/italian_cg_v3.jpg
 tldr: "Italian C before E/I = 'CH' sound (cena, ciao). C before A/O/U = 'K' sound (casa). CH always = 'K' (che). Italian G before E/I = 'J' sound (gelato). G before A/O/U = hard G (gatto). GH always = hard G (spaghetti). The H keeps C and G hard before E/I."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

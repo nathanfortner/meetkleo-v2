@@ -15,7 +15,7 @@ articleimage: Articles/spanish_love_v1.jpg
 tldr: "Spanish has two main ways to say 'I love you': 'te quiero' (casual, for family/friends/new relationships) and 'te amo' (deep romantic love). Using 'te amo' too early can seem intense! Common terms of endearment: 'mi amor' (my love), 'cariño' (darling)."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

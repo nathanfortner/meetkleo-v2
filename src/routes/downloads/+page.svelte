@@ -1,5 +1,5 @@
 <script>
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
       
     let title = 'Download Kleo App';
     let metadescription = 'download Kleo from the apple app store or on the google play store';

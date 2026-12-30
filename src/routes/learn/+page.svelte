@@ -1,12 +1,12 @@
 
 <script>
-    import { page } from '$app/stores';
-    import { valueLang } from "$lib/utils/stores.js";
-    import { contents } from '$lib/utils/stores.js';
-    import Contentcard from '$lib/components/contentcard.svelte';
-    import Seohead from '$lib/SEO/seohead.svelte';
+    import { page } from '$app/state';
+    import { valueLang } from "#lib/utils/stores.js";
+    import { contents } from '#lib/utils/stores.js';
+    import Contentcard from '#lib/components/contentcard.svelte';
+    import Seohead from '#lib/SEO/seohead.svelte';
     
-    let klg = $page.url.searchParams.get('klg');
+    let klg = page.url.searchParams.get('klg');
 
     if (klg === 'German' || klg === 'Italian' || klg === 'Spanish' || klg === 'Ukrainian') {
         $valueLang = klg;

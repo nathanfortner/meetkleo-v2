@@ -1,6 +1,6 @@
 <script>
-   import Seohead from '$lib/SEO/seohead.svelte';
-   import SchemaArticle from '$lib/SEO/SchemaArticle.svelte';
+   import Seohead from '#lib/SEO/seohead.svelte';
+   import SchemaArticle from '#lib/SEO/SchemaArticle.svelte';
    export let data;
 
    let seo_fname = data.fname.slice(2);

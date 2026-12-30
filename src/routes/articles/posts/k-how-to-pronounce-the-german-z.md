@@ -15,7 +15,7 @@ articleimage: Articles/zblog_cover2_10_1_22.jpg
 tldr: "The German Z always sounds like 'TS' - as in 'pizza' or 'cats'. Never like the English 'z' in 'zoo'. So 'zehn' (ten) sounds like 'tsehn', and 'Zeit' (time) sounds like 'tseit'. It's consistent and never changes."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

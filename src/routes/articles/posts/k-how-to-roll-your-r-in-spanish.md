@@ -15,7 +15,7 @@ articleimage: Articles/spanish_rr_v3.jpg
 tldr: "Spanish has two R sounds: the single R (a quick tongue tap) and the rolled RR (a trill). The RR appears between vowels (perro) and the rolled sound also occurs with single R at word beginnings (rosa) or after L/N (alrededor). Practice by saying 'butter' quickly - that middle sound is close to the Spanish tap R."
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

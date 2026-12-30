@@ -15,7 +15,7 @@ articleimage: Articles/ukrainian_dyakuyu_v3.jpg
 tldr: "Basic: 'дякую' (DYAH-koo-yoo) = thank you. Emphatic: 'дуже дякую' (very much), 'щиро дякую' (sincerely). Responses: 'будь ласка' (you're welcome/please), 'нема за що' (it's nothing), 'прошу' (you're welcome). Дякую comes from an ancient word meaning 'to give thanks.'"
 ---
 <script>
-	import Kaudio from '$lib/components/audioelement.svelte';
+	import Kaudio from '#lib/components/audioelement.svelte';
 	let WEB_IMG_BASE_URL = `https://ddseu0ssi.mo.cloudinary.net/web/images/`;
 	let IMG_CLOUD_RESIZE = `?tx=c_fill,g_auto,h_300,w_550`;
 </script>

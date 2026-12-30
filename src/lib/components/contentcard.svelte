@@ -1,5 +1,5 @@
 <script>
-  import { valueLang } from "$lib/utils/stores.js";
+  import { valueLang } from "#lib/utils/stores.js";
 
   export let contents;
   
