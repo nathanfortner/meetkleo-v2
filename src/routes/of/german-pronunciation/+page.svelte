@@ -24,7 +24,7 @@
             </p>
             
                 <button class="mt-4 font-semibold">
-                    <a href={downloadLink} onclick="fathom.trackGoal('EQAQD10G', 10);">
+                    <a href={downloadLink} onclick={() => fathom.trackGoal('EQAQD10G', 10)}>
                         <span>Explore Free Lesson</span>
                         <span>Download Now - iPhone</span>
                     </a>
@@ -127,7 +127,7 @@
             </div>
                      <div class="flex flex-col px-4 max-w-[700px] mx-auto">
                 <button class="mt-2 text-slate-100 px-2 py-1">
-                    <a href={downloadLink} onclick="fathom.trackGoal('EQAQD10G', 20);">
+                    <a href={downloadLink} onclick={() => fathom.trackGoal('EQAQD10G', 20)}>
                         <span>Explore Free Lesson</span>
                         <span>Download Now - iPhone</span>
                     </a>
@@ -242,16 +242,16 @@
                 />
             </div>
             <div class="min-w-[250px] md:max-w-[500px] mx-auto">
-                <p class="text-[26px]">
+                <div class="text-[26px]">
                     <strong class="text-center">
                         <span>Start <h6 class="inline text-transparent md:text-8xl bg-clip-text bg-gradient-to-r from-yellow-600 to-yellow-300">Your</h6> Pronunciation Transformation</span>
                     </strong>
-                </p>
+                </div>
             </div>
         </div>
     <div class="flex flex-col max-w-[700px] mx-auto justify-center mt-4">
         <button class="text-slate-100 px-2 py-1">
-            <a href={downloadLink} onclick="fathom.trackGoal('EQAQD10G', 30);">  
+            <a href={downloadLink} onclick={() => fathom.trackGoal('EQAQD10G', 30)}>  
             <span>Explore Free Lesson</span>
             <span>Download Now - iPhone</span>
             </a>
@@ -300,16 +300,16 @@
             </div>
         </div>          
         <div class="md:max-w-[500px] mx-auto mt-8 text-black">
-            <p class="text-[26px] font-semibold tex-center">
+            <div class="text-[26px] font-semibold tex-center">
             <span>Unleash The <h6 class="inline text-transparent md:text-6xl bg-clip-text bg-gradient-to-r from-yellow-600 to-yellow-300">German You</h6></span>       
-            </p>
+            </div>
         </div>
     </div>
 </div>
 
     <div class="flex flex-col px-4 max-w-[700px] mx-auto">
         <button class="mt-6 text-slate-100 px-2 py-1">
-            <a href={downloadLink} onclick="fathom.trackGoal('EQAQD10G', 40);">
+            <a href={downloadLink} onclick={() => fathom.trackGoal('EQAQD10G', 40)}>
             <span>Explore Free Lesson</span>
             <span>Download Now - iPhone</span>
             </a>

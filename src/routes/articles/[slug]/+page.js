@@ -45,7 +45,7 @@ export function entries() {
 export async function load({ params }) {
     // Validate slug: only allow lowercase letters, numbers, and hyphens
     if (!params.slug || !/^[a-z0-9-]+$/.test(params.slug)) {
-        throw error(404, 'Invalid article slug');
+        error(404, 'Invalid article slug');
     }
 
     try {
@@ -68,6 +68,6 @@ export async function load({ params }) {
         }    
     } catch (error) {
         console.log('could not find the requested blog page', error);
-        throw redirect(307, '/learn');
+        redirect(307, '/learn');
     }
   }
